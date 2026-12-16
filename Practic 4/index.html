@@ -6,6 +6,14 @@
         <title>Страны Европы</title>
         <link rel="stylesheet" href="CSS/bootstrap.min.css">
         <script src="js/bootstrap.bundle.min.js"></script>
+        <style>
+            
+            @media (min-width: 992px) {
+                .gallery {
+                    height: 400px;
+                }
+            }
+        </style>
     </head>
     <body class="container-fluid col-lg-11 py-2">
         <header class="mb-2">
@@ -22,31 +30,31 @@
             </nav>
         </header>
         <main class="container-fluid">
-            <div class="row g-1 mb-2">
-                <div class="col-12 col-lg-8">
-                    <div class="row g-1">
+            <div class="row g-1 mb-2 gallery">
+                <div class="col-12 col-lg-8 d-flex flex-column">
+                    <div class="row g-1 flex-grow-1">
                         <div class="col-12 col-lg-6">
-                            <img class="w-100" height="120" src="images/ban_fr.png" alt="Париж">
+                            <img class="w-100 h-100" src="images/ban_fr.png" alt="Париж">
                         </div>
                         <div class="col-12 col-lg-6">
-                            <img class="w-100" height="120" src="images/ban_it.png" alt="Рим">
+                            <img class="w-100 h-100" src="images/ban_it.png" alt="Рим">
                         </div>
                         <div class="col-12 col-lg-6">
-                            <img class="w-100" height="120" src="images/ban_pl.png" alt="Варшава">
+                            <img class="w-100 h-100" src="images/ban_pl.png" alt="Варшава">
                         </div>
                         <div class="col-12 col-lg-6">
-                            <img class="w-100" height="120" src="images/ban_nl.png" alt="Амстердам">
+                            <img class="w-100 h-100" src="images/ban_nl.png" alt="Амстердам">
                         </div>
                     </div>
                 </div>
-                <div class="col-12 col-lg-4">
-                    <img class="w-100" height="244" src="images/ban_big.png" alt="Москва">
+                <div class="col-12 col-lg-4 h-100 ">
+                    <img class="w-100 h-100" src="images/ban_big.png" alt="Москва">
                 </div>
             </div>
             <div class="row col-lg-11 mx-auto g-2">
                 <div class="col-12 col-lg-3">
                     <div class="h-100 d-flex flex-column gap-3 bg-secondary-subtle rounded-3 p-3">
-                        <img class="w-100 rounded-5" height="90" src="images/art_eu.png" alt="Европейский союз">
+                        <img class="w-100 h-100 rounded-5" src="images/art_eu.png" alt="Европейский союз">
 
                         <h2 class="h5 text-center">Европейский союз</h2>
 
@@ -65,13 +73,13 @@
 
                         <p class="mb-0">В Европе есть крупные государства и микрогосударства. Диаграмма сравнивает десять стран по численности населения.</p>
 
-                        <img class="w-100 rounded-4" height="90"
+                        <img class="w-100 h-100 rounded-4"
                              src="images/art_pop.png" alt="Население">
 
                         <a class="mt-auto align-self-end link-dark" href="#">Подробнее</a>
                     </div>
                     <div class=" h-100 d-flex flex-column gap-3 bg-primary-subtle rounded-3 p-3">
-                        <img class="w-100 rounded-4" height="90"
+                        <img class="w-100 h-100 rounded-4"
                              src="images/side_ee.png" alt="Эстония">
 
                         <h2 class="h5 text-center">Столицы Европы</h2>
@@ -82,41 +90,44 @@
                     </div>
                 </div>
                 <div class="col-12 col-lg-6 d-flex flex-column gap-2">
-                    <div class="d-flex flex-row p-3 rounded bg-danger-subtle flex-fill">
+                    <div class="d-flex flex-column flex-lg-row p-3 rounded bg-danger-subtle flex-fill">
                         <h2 class="col-12 col-lg-2 h6">Бельгия</h2>
-                        <div class="col-12 col-lg-6 ">
+
+                        <div class="col-12 col-lg-6 px-lg-2 mb-2 mb-lg-0">
                             <p>Брюссель — столица Бельгии и один из центров работы институтов ЕС.</p>
-                            <a class="btn btn-primary btn-sm ms-auto" href="#">Подробнее</a>
+                            <a class="btn btn-primary btn-sm" href="#">Подробнее</a>
                         </div>
+
                         <div class="col-12 col-lg-4">
-                            <img class="w-100 rounded-4" height="108" src="images/side_be.png" alt="Бельгия">
+                            <img class="w-100 h-100 rounded-4"
+                                 src="images/side_be.png" alt="Бельгия">
                         </div>
                     </div>
-                    <div class="d-flex flex-row p-3 rounded bg-danger-subtle flex-fill">
+                    <div class="d-flex flex-column flex-lg-row p-3 rounded bg-danger-subtle flex-fill">
                         <h2 class="col-12 col-lg-2 h6">Австрия</h2>
-                        <div class="col-12 col-lg-6 ">
+                        <div class="col-12 col-lg-6 px-lg-2 mb-2 mb-lg-0">
                             <p>Вена стоит на Дунае. Город известен оперой и дворцами эпохи Габсбургов.</p>
                             <a class="btn btn-primary btn-sm ms-auto" href="#">Подробнее</a>
                         </div>
                         <div class="col-12 col-lg-4">
-                            <img class="w-100 rounded-4" height="108" src="images/side_at.png" alt="Австрия">
+                            <img class="w-100 h-100 rounded-4" src="images/side_at.png" alt="Австрия">
                         </div>
                     </div>
-                    <div class="d-flex flex-row p-3 rounded bg-danger-subtle flex-fill">
+                    <div class="d-flex flex-column flex-lg-row p-3 rounded bg-danger-subtle flex-fill">
                         <div class="col-12 col-lg-4">
-                            <img class="w-100 rounded-4" height="108" src="images/side_ie.png" alt="Ирландия">
+                            <img class="w-100 h-100 rounded-4" src="images/side_ie.png" alt="Ирландия">
                         </div>
-                        <div class="col-12 col-lg-6 ">
+                        <div class="col-12 col-lg-6 px-lg-2 mb-2 mb-lg-0">
                             <p>Дублин расположен на берегу Ирландского моря, в устье реки Лиффи.</p>
                             <a class="btn btn-primary btn-sm ms-auto" href="#">Подробнее</a>
                         </div>
                         <h2 class="col-12 col-lg-2 h6">Ирландия</h2>
                     </div>
-                    <div class="d-flex flex-row p-3 rounded bg-danger-subtle flex-fill">
+                    <div class="d-flex flex-column flex-lg-row p-3 rounded bg-danger-subtle flex-fill">
                         <div class="col-12 col-lg-4">
-                            <img class="w-100 rounded-4" height="108" src="images/side_ro.png" alt="Румыния">
+                            <img class="w-100 h-100 rounded-4" src="images/side_ro.png" alt="Румыния">
                         </div>
-                        <div class="col-12 col-lg-6 ">
+                        <div class="col-12 col-lg-6 px-lg-2 mb-2 mb-lg-0">
                             <p>Бухарест — столица Румынии. Город расположен на реке Дымбовица.</p>
                             <a class="btn btn-primary btn-sm ms-auto" href="#">Подробнее</a>
                         </div>
